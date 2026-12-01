@@ -1,0 +1,10 @@
+{
+  "description": "Создаёт прототип на основе загруженных файлов, помогая быстро превратить исходные материалы в наглядную концепцию для обсуждения и доработки.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
